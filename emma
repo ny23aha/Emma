@@ -1,0 +1,355 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaTech Solutions</title>
+
+<style>
+:root{
+    --primary:#0f172a;
+    --secondary:#2563eb;
+    --light:#f8fafc;
+    --dark:#1e293b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:var(--light);
+    color:#333;
+}
+
+header{
+    background:var(--primary);
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(15,23,42,.8),rgba(15,23,42,.8)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1800&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:var(--secondary);
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:8px;
+    display:inline-block;
+}
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+    color:var(--primary);
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:var(--secondary);
+    margin-bottom:15px;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:15px;
+}
+
+.stats{
+    background:var(--primary);
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    text-align:center;
+    gap:30px;
+}
+
+.stat h2{
+    font-size:3rem;
+    color:#60a5fa;
+}
+
+.contact{
+    background:#eef2ff;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:var(--secondary);
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    nav ul{
+        gap:15px;
+        flex-wrap:wrap;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NovaTech</div>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <h1>Impulsamos el crecimiento de tu empresa</h1>
+        <p>
+            Soluciones digitales, consultoría estratégica y tecnología
+            para empresas modernas.
+        </p>
+        <a href="#contacto" class="btn">Solicitar Información</a>
+    </div>
+</section>
+
+<section id="servicios">
+    <h2 class="section-title">Nuestros Servicios</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Desarrollo Web</h3>
+            <p>
+                Sitios web corporativos, tiendas online y plataformas
+                personalizadas para tu negocio.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Marketing Digital</h3>
+            <p>
+                Posicionamiento SEO, campañas publicitarias y crecimiento
+                de marca.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Consultoría Empresarial</h3>
+            <p>
+                Optimización de procesos, transformación digital y
+                mejora de productividad.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2 class="section-title">Quiénes Somos</h2>
+
+    <div class="about">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1600&auto=format&fit=crop">
+
+        <div>
+            <h3 style="font-size:2rem;margin-bottom:20px;">
+                Más de 10 años creando soluciones empresariales
+            </h3>
+
+            <p>
+                Ayudamos a organizaciones a crecer mediante innovación,
+                tecnología y estrategias orientadas a resultados.
+            </p>
+
+            <br>
+
+            <p>
+                Nuestro equipo combina experiencia técnica y visión de
+                negocio para generar impacto real.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stats-grid">
+
+        <div class="stat">
+            <h2>250+</h2>
+            <p>Proyectos Completados</p>
+        </div>
+
+        <div class="stat">
+            <h2>120+</h2>
+            <p>Clientes Satisfechos</p>
+        </div>
+
+        <div class="stat">
+            <h2>10+</h2>
+            <p>Años de Experiencia</p>
+        </div>
+
+        <div class="stat">
+            <h2>24/7</h2>
+            <p>Soporte Técnico</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contacto">
+    <h2 class="section-title">Contáctanos</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="text" placeholder="Empresa">
+        <textarea rows="5" placeholder="Mensaje" required></textarea>
+
+        <button type="submit">Enviar Mensaje</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 NovaTech Solutions. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+document
+.getElementById("contactForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Mensaje enviado correctamente.");
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
+```
